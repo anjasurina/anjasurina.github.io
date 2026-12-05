@@ -1,3 +1,31 @@
+document.addEventListener("click", function (event) {
+  const toggleBtn = event.target.closest("button.tldr-toggle");
+  if (toggleBtn) {
+    const summary = document.getElementById(toggleBtn.getAttribute("aria-controls"));
+    if (!summary) return;
+    const open = summary.hidden;
+    summary.hidden = !open;
+    toggleBtn.setAttribute("aria-expanded", String(open));
+    toggleBtn.closest("li")?.classList.toggle("tldr-open", open);
+    return;
+  }
+
+  if (event.target.closest("a, button, .more-authors")) return;
+  const selection = window.getSelection();
+  if (selection && selection.toString().length > 0) return;
+
+  const item = event.target.closest(".publications ol.bibliography > li");
+  if (!item) return;
+  const summary = item.querySelector(".tldr");
+  if (!summary) return;
+
+  const open = summary.hidden;
+  summary.hidden = !open;
+  item.classList.toggle("tldr-open", open);
+  const btn = item.querySelector("button.tldr-toggle");
+  if (btn) btn.setAttribute("aria-expanded", String(open));
+});
+
 $(document).ready(function () {
   // add toggle functionality to abstract and bibtex buttons
   $("a.abstract").click(function () {

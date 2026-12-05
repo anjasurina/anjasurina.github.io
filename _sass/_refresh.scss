@@ -201,6 +201,20 @@ a:hover,
 // Publications
 .publications {
   ol.bibliography li {
+    margin-bottom: 0.9rem;
+    margin-inline: -0.6rem;
+    padding: 0.35rem 0.6rem;
+    border-radius: 4px;
+    transition: background-color 0.15s ease;
+
+    &:has(.tldr) {
+      cursor: pointer;
+
+      &:hover {
+        background-color: rgba(43, 42, 39, 0.028);
+      }
+    }
+
     .title {
       font-weight: 500;
     }
@@ -236,11 +250,45 @@ a:hover,
       letter-spacing: 0.02em;
     }
 
+    .links button.tldr-toggle {
+      padding: 0 0.75rem 0 0;
+      margin: 0;
+      border: 0;
+      border-right: 1px solid var(--global-divider-color);
+      background: none;
+      font-family: $font-mono;
+      font-size: 0.75rem;
+      font-weight: 400;
+      letter-spacing: 0.02em;
+      color: var(--global-text-color-light);
+      cursor: pointer;
+
+      &:hover,
+      &:focus-visible {
+        color: var(--global-theme-color);
+        text-decoration: underline;
+        text-decoration-thickness: 1px;
+        text-underline-offset: 0.2em;
+        text-decoration-color: color-mix(in srgb, currentColor 55%, transparent);
+      }
+
+      &[aria-expanded="true"] {
+        color: var(--global-text-color);
+        text-decoration: underline;
+        text-decoration-thickness: 1px;
+        text-underline-offset: 0.2em;
+        text-decoration-color: var(--global-theme-color);
+      }
+    }
+
     .tldr {
-      margin: 0.35rem 0 0;
+      margin: 0.5rem 0 0.1rem;
+      padding: 0.05rem 0 0.05rem 0.85rem;
+      border-left: 2px solid color-mix(in srgb, var(--global-theme-color) 45%, transparent);
       font-size: 0.88rem;
-      line-height: 1.5;
+      line-height: 1.55;
       color: color-mix(in srgb, var(--global-text-color) 58%, var(--global-text-color-light));
+      cursor: text;
     }
   }
 }

@@ -233,6 +233,15 @@
 
     <!-- Links/Buttons -->
     <div class="links">
+      {% if entry.tldr %}
+        <button
+          type="button"
+          class="tldr-toggle"
+          aria-expanded="false"
+          aria-controls="{{ entry.key }}-tldr"
+          >tldr</button
+        >
+      {% endif %}
       {% if entry.abstract %}
         <a class="abstract btn btn-sm z-depth-0" role="button">Abs</a>
       {% endif %}
@@ -300,7 +309,7 @@
     </div>
     </div>
     {% if entry.tldr %}
-      <p class="tldr">{{ entry.tldr }}</p>
+      <p class="tldr" id="{{ entry.key }}-tldr" hidden>{{ entry.tldr }}</p>
     {% endif %}
     {% if site.enable_publication_badges %}
       {% assign entry_has_altmetric_badge = false %}
