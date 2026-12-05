@@ -4,7 +4,7 @@ title: About
 permalink: /
 description: >
   PhD candidate at EPFL and Research Fellow at Inherent Laboratories, working on
-  post-training LMs for scientific discovery, self-improving AI systems, and understanding their cognition and intelligence.
+  post-training LLMs, particularly for scientific and mathematical discovery, and on self-improving AI systems.
 keywords: >
   Anja Surina, EPFL, Caglar Gulcehre, Emmanuel Abbe, PhD candidate, machine learning, LLMs,
   large language models, AI for math, AI for science, mathematical discovery,
@@ -31,7 +31,7 @@ announcements:
 
 I am a PhD candidate at <a href="https://www.epfl.ch/schools/ic/"><img class="inline-logo logo-wordmark logo-standalone" src="/assets/img/logos/epfl.svg" alt="EPFL"></a> advised by [Prof Caglar Gulcehre](https://www.caglar.ai/) and [Prof Emmanuel Abbe](https://abbelab.ai/), and a Research Fellow at <a href="https://inherentlabs.ai/"><img class="inline-logo logo-small" src="/assets/img/logos/inherent.svg" alt="">Inherent Laboratories</a>.
 
-<p class="research-statement">My research focuses on post-training LMs for scientific discovery, self-improving AI systems, and understanding their cognition and intelligence.</p>
+<p class="research-statement">My research focuses on post-training LLMs, particularly for scientific and mathematical discovery, and on self-improving AI systems.</p>
 
 Previously, I did research at:
 
