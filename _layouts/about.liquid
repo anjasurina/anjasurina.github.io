@@ -56,9 +56,13 @@ layout: default
 
   {% if page.publications %}
     <article class="about-content">
-      <h2>Publications</h2>
+      <h2>Selected Publications</h2>
       <div class="publications">
-        {% bibliography %}
+        {% bibliography --query @*[selected=true]* %}
+      </div>
+      <h2>Other Publications</h2>
+      <div class="publications">
+        {% bibliography --query @*[selected!=true] %}
       </div>
       <p class="pub-footnote">* equal contribution</p>
     </article>
